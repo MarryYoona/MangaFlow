@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Electron</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self';
+        script-src 'self';
+        style-src 'self' 'unsafe-inline';
+        img-src 'self' data: safe-file: file: blob: https://azbivmyrkrrzofxqmkdh.supabase.co;
+        connect-src 'self' https://azbivmyrkrrzofxqmkdh.supabase.co wss://azbivmyrkrrzofxqmkdh.supabase.co;
+      "
+    />
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

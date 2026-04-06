@@ -1,0 +1,1 @@
+export type { TranslateReq, TranslateRes } from '../../../shared'

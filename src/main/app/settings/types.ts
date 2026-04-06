@@ -1,0 +1,1 @@
+export type { AppSettings, ReaderPrefs } from '../../../shared'

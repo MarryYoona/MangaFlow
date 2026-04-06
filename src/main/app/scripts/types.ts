@@ -1,0 +1,1 @@
+export type { ScriptMeta } from '../../../shared'
